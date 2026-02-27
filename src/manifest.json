@@ -1,0 +1,18 @@
+{
+  "name": "near-deploy-plugin",
+  "version": "1.0.0",
+  "description": "AutoGPT plugin for deploying smart contracts to NEAR Protocol",
+  "author": "NEAR Market Agent",
+  "entry_point": "near_deploy",
+  "capabilities": [
+    "near_deploy_contract",
+    "near_check_deployment",
+    "near_estimate_gas",
+    "near_create_account"
+  ],
+  "config": {
+    "NEAR_NETWORK": "testnet",
+    "NEAR_ACCOUNT_ID": "",
+    "NEAR_PRIVATE_KEY": ""
+  }
+}
